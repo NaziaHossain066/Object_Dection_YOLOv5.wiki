@@ -4,7 +4,29 @@ In this thesis, DNN for real-time vehicle detection in the challenging context o
 
 ## Dataset 
 
-In this thesis, machine learning algorithms for real-time vehicle detection in the challenging context of Bangladesh were explored. Using YOLOv5, trained on the "DhakaAI" dataset via PyTorch in Google Colaboratory, diverse vehicle types were accurately classified. Roboflow organized the dataset, ensuring high-quality inputs, while real-time detection was achieved through an IP camera, enabling seamless wireless video streaming. This research signifies a crucial step towards intelligent traffic systems and the integration of autonomous vehicles in Bangladesh.
+The dataset is composed of vehicle images, where an image contains a vehicle of one or more of 21 different classes of vehicle. This makes the dataset useful for multiple vehicle detection and recognition. 
+The considered vehicle classes are: 
+1. ambulance
+2. auto-rickshaw
+3. bicycle
+4. bus
+5. car
+6. garbage van
+7. human hauler
+8. minibus
+9. minivan 
+10. motorbike 
+11. Pickup 
+12. army vehicle 
+13. police car 
+14. rickshaw 
+15. scooter 
+16. Suv 
+17. taxi 
+18. three-wheelers (CNG) 
+19. truck 
+20. van 
+21. wheelbarrow
 
 Training Set and Test Set 1: https://doi.org/10.7910/DVN/POREXF
 
