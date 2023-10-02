@@ -38,4 +38,8 @@ Exposure variation ranging from -.25 to.25, rotation ranging from -15 to 15 degr
 Network Architecture for YOLOv5
 ![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/YOLOv5-1.png)
 
+## Result
+![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/metrics%20map%200.5.PNG)
+![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/results.png)
+
 ![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/val_batch0_pred.jpg)
