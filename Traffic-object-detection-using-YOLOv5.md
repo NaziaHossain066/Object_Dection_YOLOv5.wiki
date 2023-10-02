@@ -30,4 +30,12 @@ The considered vehicle classes are:
 
 Training Set and Test Set 1: https://doi.org/10.7910/DVN/POREXF
 
+## Data Preprocessing
+
+Exposure variation ranging from -.25 to.25, rotation ranging from -15 to 15 degrees, cropping, cutout and blurring
+
+## Model
+Network Architecture for YOLOv5
+![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/YOLOv5-1.png)
+
 ![](https://github.com/NaziaHossain066/Object_Dection_YOLOv5/blob/main/val_batch0_pred.jpg)
